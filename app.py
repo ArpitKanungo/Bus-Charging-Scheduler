@@ -5,7 +5,7 @@ from scheduler.engine import SimulationEngine
 from ui.views import render_bus_timetable, render_station_view
 
 st.set_page_config(page_title="Bus Charging Scheduler", layout="wide")
-st.title("EV Bus Fleet Scheduler")
+st.title("Bus Fleet Scheduler")
 
 scenario_files = {
     "Scenario 1: Even Spacing": "data/scenario_1.json",
