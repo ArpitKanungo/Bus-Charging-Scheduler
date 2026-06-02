@@ -1,0 +1,156 @@
+{
+  "scenario_name": "Scenario 3",
+  "weights": {
+    "individual_wait": 1.0,
+    "operator_smoothness": 1.0,
+    "overall_network": 1.0
+  },
+  "network": {
+    "route_name": "Bengaluru-Kochi",
+    "stations": [
+      {
+        "id": "Bengaluru",
+        "chargers": 99,
+        "is_endpoint": true
+      },
+      {
+        "id": "A",
+        "chargers": 1,
+        "is_endpoint": false
+      },
+      {
+        "id": "B",
+        "chargers": 1,
+        "is_endpoint": false
+      },
+      {
+        "id": "C",
+        "chargers": 1,
+        "is_endpoint": false
+      },
+      {
+        "id": "D",
+        "chargers": 1,
+        "is_endpoint": false
+      },
+      {
+        "id": "Kochi",
+        "chargers": 99,
+        "is_endpoint": true
+      }
+    ],
+    "segments": [
+      {
+        "from_station": "Bengaluru",
+        "to_station": "A",
+        "distance_km": 100
+      },
+      {
+        "from_station": "A",
+        "to_station": "B",
+        "distance_km": 120
+      },
+      {
+        "from_station": "B",
+        "to_station": "C",
+        "distance_km": 100
+      },
+      {
+        "from_station": "C",
+        "to_station": "D",
+        "distance_km": 120
+      },
+      {
+        "from_station": "D",
+        "to_station": "Kochi",
+        "distance_km": 100
+      }
+    ]
+  },
+  "buses": [
+    {
+      "id": "bus-BK-01",
+      "operator": "kpn",
+      "direction": "Bengaluru->Kochi",
+      "departure_time_mins": 1140
+    },
+    {
+      "id": "bus-BK-02",
+      "operator": "freshbus",
+      "direction": "Bengaluru->Kochi",
+      "departure_time_mins": 1155
+    },
+    {
+      "id": "bus-BK-03",
+      "operator": "flixbus",
+      "direction": "Bengaluru->Kochi",
+      "departure_time_mins": 1170
+    },
+    {
+      "id": "bus-BK-04",
+      "operator": "kpn",
+      "direction": "Bengaluru->Kochi",
+      "departure_time_mins": 1185
+    },
+    {
+      "id": "bus-BK-05",
+      "operator": "freshbus",
+      "direction": "Bengaluru->Kochi",
+      "departure_time_mins": 1200
+    },
+    {
+      "id": "bus-BK-06",
+      "operator": "flixbus",
+      "direction": "Bengaluru->Kochi",
+      "departure_time_mins": 1215
+    },
+    {
+      "id": "bus-BK-07",
+      "operator": "kpn",
+      "direction": "Bengaluru->Kochi",
+      "departure_time_mins": 1230
+    },
+    {
+      "id": "bus-BK-08",
+      "operator": "freshbus",
+      "direction": "Bengaluru->Kochi",
+      "departure_time_mins": 1245
+    },
+    {
+      "id": "bus-BK-09",
+      "operator": "flixbus",
+      "direction": "Bengaluru->Kochi",
+      "departure_time_mins": 1260
+    },
+    {
+      "id": "bus-BK-10",
+      "operator": "kpn",
+      "direction": "Bengaluru->Kochi",
+      "departure_time_mins": 1275
+    },
+    {
+      "id": "bus-BK-01",
+      "operator": "freshbus",
+      "direction": "Kochi->Bengaluru",
+      "departure_time_mins": 1140
+    },
+    {
+      "id": "bus-BK-02",
+      "operator": "flixbus",
+      "direction": "Kochi->Bengaluru",
+      "departure_time_mins": 1175
+    },
+    {
+      "id": "bus-BK-03",
+      "operator": "kpn",
+      "direction": "Kochi->Bengaluru",
+      "departure_time_mins": 1210
+    },
+    {
+      "id": "bus-BK-04",
+      "operator": "freshbus",
+      "direction": "Kochi->Bengaluru",
+      "departure_time_mins": 1245
+    }
+  ]
+}
